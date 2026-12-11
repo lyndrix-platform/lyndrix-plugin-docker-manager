@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-12-11
+
+### Changed
+- The plugin and its navigation entries are now called **Docker** (before: "Docker Manager"); no functional or
+  data changes.
+
 ## [1.3.0] - 2026-11-15
 Security audit 2026-11. Minimum core unchanged.
 React bundle rebuild needed (permission-aware controls, TLS badge and fields, `audit` capability flag).

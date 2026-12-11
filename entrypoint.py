@@ -54,8 +54,8 @@ from .app.ui.nicegui.widget import render_dashboard_widget as _render_widget
 
 manifest = ModuleManifest(
     id="lyndrix.plugin.docker",
-    name="Docker Manager",
-    version="1.3.0",
+    name="Docker",
+    version="1.3.1",
     description="Docker proxy monitoring with runtime controls (start/stop/restart/logs/shell).",
     author="Lyndrix",
     icon="view_in_ar",
@@ -71,13 +71,13 @@ manifest = ModuleManifest(
     react_routes=[
         {
             "path": "/docker",
-            "label": "Docker Manager",
+            "label": "Docker",
             "icon": "view_in_ar",
             "sidebar_visible": True,
         },
         {
             "path": "/docker/settings",
-            "label": "Docker Manager Einstellungen",
+            "label": "Docker Einstellungen",
             "icon": "settings",
             "sidebar_visible": False,
         },

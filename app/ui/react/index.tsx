@@ -5,6 +5,6 @@ import PluginApp from './PluginApp'
 ;(window as unknown as Record<string, unknown>)['__lyndrix_plugin_lyndrix_plugin_docker'] = {
   PluginApp,
   pluginRoutes: [
-    { path: '/docker', label: 'Docker Manager', icon: 'view_in_ar', sidebar_visible: true },
+    { path: '/docker', label: 'Docker', icon: 'view_in_ar', sidebar_visible: true },
   ],
 }
